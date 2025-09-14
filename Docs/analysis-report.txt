@@ -1,0 +1,29 @@
+Analysis Report - Java Syntax Handson
+
+
+1. Analisis Error
+ - in here is just reading the codes and solve the error because of the unfinish codes
+
+2. Naming Convention
+ - in this task is just making the ones on the comment form into a coding form of it
+
+3. Data Type Limits
+ - knowing how overflow works
+
+ 4. Simple Calculator
+  - making simple calculator with addition, subtraction, division, multiplication, and modulo
+
+ 5. Type Casting Experiment
+  - knowing what is overflowing by converting the variables like from int to double
+
+ 6. Data Loss Study
+ - making big number type convert to small number type so that we could see it overflow
+
+ 7. Biodata Mahasiswa
+ - just adding more into the I/O on the students biodata
+
+ 8. Unit Converter
+ - making a simple converter which has meter -> centimeter, Celsius -> Fahrenheit, and IDR -> USD
+
+ 9. Grade Calculator
+ - making grade calculation while also adding convertion to IPK and limit the number value only until 0-100
