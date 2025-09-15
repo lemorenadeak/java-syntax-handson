@@ -13,11 +13,11 @@ public class NamingConvention {
 
         // Contoh:
         String namaLengkapMahasiswa = "Elmore Melashenkho Nadeak";
-        int nomor_induk_mahasiswa = 2481047;
-        double IPK_semester_lalu = 3.5;
-        boolean status_aktif_kuliah = true;
-        String alamat_rumah ="silang";
-        int jumlah_SKS_yang_diambil = 21;
+        int nomorIndukMahasiswa = 2481047;
+        double ipkSemesterLalu = 3.5;
+        boolean statusAktifKuliah = true;
+        String alamatRumah ="silang";
+        int jumlahSKSYangDiambil = 21;
 
         // Lanjutkan untuk variabel lainnya...
 
@@ -26,10 +26,10 @@ public class NamingConvention {
 
         // Lengkapi output di sini
         System.out.println("Nama Lengkap: " + namaLengkapMahasiswa);
-        System.out.println("nomor induk mahasiswa: " + nomor_induk_mahasiswa);
-        System.out.println("IPK semester lalu: " + IPK_semester_lalu);
-        System.out.println("status aktif kuliah: " +  status_aktif_kuliah);
-        System.out.println("alamat rumah: " + alamat_rumah);
-        System.out.println(" jumlah SKS yang diambil: " + jumlah_SKS_yang_diambil);
+        System.out.println("nomor induk mahasiswa: " + nomorIndukMahasiswa);
+        System.out.println("IPK semester lalu: " + ipkSemesterLalu);
+        System.out.println("status aktif kuliah: " +  statusAktifKuliah);
+        System.out.println("alamat rumah: " + alamatRumah);
+        System.out.println(" jumlah SKS yang diambil: " + jumlahSKSYangDiambil);
     }
 }

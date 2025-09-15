@@ -12,24 +12,24 @@ public class DataTypeLimits {
 
         // TODO: Lakukan hal yang sama untuk short, int, long, float, double
 
-        short minshortbytevalue = Byte.MIN_VALUE;
-        short maxshortbytevalue = Byte.MAX_VALUE;
+        short minshortbytevalue = Short.MIN_VALUE;
+        short maxshortbytevalue = Short.MAX_VALUE;
         System.out.println("Short - Min: " + minshortbytevalue + ", Max: " + maxshortbytevalue);
 
-        int intminByteValue = Byte.MIN_VALUE;
-        int  intmaxByteValue = Byte.MAX_VALUE;
+        int intminByteValue = Integer.MIN_VALUE;
+        int  intmaxByteValue = Integer.MAX_VALUE;
         System.out.println("int - Min: " + intminByteValue + ", Max: " + intmaxByteValue);
 
-        long longminByteValue = Byte.MIN_VALUE;
-        long  longmaxByteValue = Byte.MAX_VALUE;
+        long longminByteValue = Long.MIN_VALUE;
+        long  longmaxByteValue = Long.MAX_VALUE;
         System.out.println("Long - Min: " + longminByteValue + ", Max: " + longmaxByteValue);
 
-        float floatminByteValue = Byte.MIN_VALUE;
-        float  floatmaxByteValue = Byte.MAX_VALUE;
+        float floatminByteValue = Float.MIN_VALUE;
+        float  floatmaxByteValue = Float.MAX_VALUE;
         System.out.println("Float - Min: " + floatminByteValue + ", Max: " + floatmaxByteValue);
 
-        double doubleminByteValue = Byte.MIN_VALUE;
-        double  doublemaxByteValue = Byte.MAX_VALUE;
+        double doubleminByteValue = Double.MIN_VALUE;
+        double  doublemaxByteValue = Double.MAX_VALUE;
         System.out.println("Double - Min: " + doubleminByteValue + ", Max: " + doublemaxByteValue);
 
 

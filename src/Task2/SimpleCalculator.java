@@ -10,18 +10,18 @@ public class SimpleCalculator {
 
         // Input dua angka
         System.out.print("Masukkan angka pertama: ");
-        double angka1 = scanner.nextDouble();
+        int angka1 = scanner.nextInt();
 
         System.out.print("Masukkan angka kedua: ");
-        double angka2 = scanner.nextDouble();
+        int angka2 = scanner.nextInt();
 
         // Hitung dan tampilkan hasil operasi matematika
         // TODO: Implementasikan operasi berikut:
-       double addition = angka1 + angka2;
-       double subtraction = angka1 - angka2;
-       double multiplication = angka1 * angka2;
-       double division = angka1 / angka2;
-       double modulo = angka1 % angka2;
+       int addition = angka1 + angka2;
+       int subtraction = angka1 - angka2;
+       int multiplication = angka1 * angka2;
+       int division = angka1 / angka2;
+      int modulo = angka1 % angka2;
 
         // - Penjumlahan
         // - Pengurangan

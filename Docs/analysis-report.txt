@@ -1,29 +1,39 @@
 Analysis Report - Java Syntax Handson
 
-
+BAGIAN A:
 1. Analisis Error
- - in here is just reading the codes and solve the error because of the unfinish codes
+answer:
+error 1: there cant be a number before the letter like 2number. you fix it by putting the number by the end of the world
+error 2: there cant be a space in any of the variable like "first name". you fix it by putting an "_" so the result will be like first_name
+error 3: the code wont work if there is no ";" in the end of  your code. fixing the code you just add ";" in the end of your code
 
 2. Naming Convention
- - in this task is just making the ones on the comment form into a coding form of it
+answer:
+ the variables that i used are nomorIndukMahasiswa, ipkSemesterLalu, alamatRumah. these are camel|Case because the words are connected and the first word are all small letter while the second and so on first letter are capital letter.
 
-3. Data Type Limits
- - knowing how overflow works
+ 3. Class Naming
+ answer:
+ when you change it this the error word"java: class syntaxChecker is public, should be declared in a file named syntaxChecker.java"
 
- 4. Simple Calculator
-  - making simple calculator with addition, subtraction, division, multiplication, and modulo
+ BAGIAN B:
+ 1. Pemilihan Tipe Data
+ answer: double:40.0 / 6.0=6.666666666666667
+         int:40 / 6=6
+         as you can see, in int is still does run the calculator but there is data loss when doing the output not like double which have output even the  decimals
 
- 5. Type Casting Experiment
-  - knowing what is overflowing by converting the variables like from int to double
+ 2. Data Loss Experiment:
+ answer: this is the most significant data loss which is double: 3.232342341415923E8 -> float: 3.2323424E8
 
- 6. Data Loss Study
- - making big number type convert to small number type so that we could see it overflow
+ 3. Overflow Analysis:
+answer: the output is "44" this is the result of byte overflow because byte can only handle until 127 and above that will cause to overflow
 
- 7. Biodata Mahasiswa
- - just adding more into the I/O on the students biodata
+4. Practical Impact:
+answer:the converter that hav the most risk is double to float, its the most risky one since when you convert a big number from double to float some of the number from double is just gone. for example is this one "double: 3.232342341415923E8 -> float: 3.2323424E8" as you can see most of the number from double are gone so  you cant really get the exact number.
 
- 8. Unit Converter
- - making a simple converter which has meter -> centimeter, Celsius -> Fahrenheit, and IDR -> USD
 
- 9. Grade Calculator
- - making grade calculation while also adding convertion to IPK and limit the number value only until 0-100
+Bagian C
+ 1. Scanner Implementation:
+ answer: the first scanner is scanner.nextInt() i used this so that the int can be input. next one is scanner.nextLine i put the fist one on a new line below scanner.nextInt. the third one is also scanner.nextLine and the use for this is to inout a string, but because of scanner.nextInt the scanner.nexLine will be skipped but thanks to the scanner.nextLine above it, it now can read the code.
+
+ 2. Input Validation:
+ answer: if you input number thats not 0-100, the system will close itself immediately since its not the value range
